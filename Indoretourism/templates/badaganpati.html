@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li>
+                 -->
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/Badaganpati1.jpeg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1> BADA GANPATI TEMPLE</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p> Worshipped as a remover of obstacles, attracting devotees seeking blessings for new ventures. .</p>
+                <ul>
+                    <li>Situated in Indore, Madhya Pradesh, India</li>
+                    <li> Houses one of the world's largest Ganesha idols, standing 25 feet tall</li>
+                    <li>Established in 1875 by Pandit Narayana Dadhich, with support from the Holkar rulers.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">BADA GANPATI TEMPLE</h1>
+            <p> Bada Ganpati, Indore, Madhya Pradesh is a renowned temple in Indore, India, famous for its colossal
+                25-foot idol of Lord Ganesha, believed to be the world's largest, crafted uniquely from limestone,
+                jaggery, soil from seven holy cities, powdered gems (Pancharatna), and holy water, with a metallic frame
+                of gold, silver, copper, and iron, making it a significant spiritual site known more for its immense
+                statue than ancient history, attracting devotees and tourists alike to experience its divine presence.
+                The Bada Ganpati Temple, located at the western end of MG Road in Indore, is a must-visit for its
+                extraordinary Ganesha idol, which stands 25 feet tall. The deity's construction is a marvel,
+                incorporating limestone, jaggery, bricks, soil from pilgrimage sites like Kashi and Dwarka, and powder
+                of five gems, along with holy river waters, creating a unique blend of sacred elements. Built in 1875 by
+                Pandit Narayana Dadhich, this temple offers a powerful spiritual experience, though visitors should be
+                prepared for crowds and potential photography restrictions, making early morning or late afternoon
+                visits ideal for a calmer experience. </p>
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "badaganpati" %}
+    {% show_reviews "badaganpati" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.20545648016!2d75.83934687533544!3d22.720603627529552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fda2b5616ba7%3A0x8613edefb6d35c58!2sShree%20Bada%20Ganpati%20Mandir!5e0!3m2!1sen!2sin!4v1765308594900!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

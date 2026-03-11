@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li> -->
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/rajwada.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1>AMAZING RAJWADA PALACE</h1>
+                <p>POINTS</p>
+                <div class="separator"></div>
+                <p>Rajwada is centrally located in the heart of Indore, near Khajuri Bazaar.</p>
+                <ul>
+                    <li>It is a major tourist destination and hosts an evening Sound and Light Show (Tuesdays to
+                        Sundays) that narrates the history and legends of the palace and the city..</li>
+                    <li>Rajwada was commissioned by Malhar Rao Holkar, the founder of the Holkar dynasty, in the 18th
+                        century</li>
+                    <li>The seven-storey structure showcases a mixed architectural style, primarily featuring a blend of
+                        Maratha, Mughal, and French designs</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">AMAZING RAJWADA</h1>
+            <p>Rajwada, a magnificent seven-story palace also known as the Holkar Palace, stands as a defining symbol of
+                Indore, Madhya Pradesh. Commissioned by Malhar Rao Holkar, the founder of the Holkar dynasty,
+                construction began in 1747 A.D. and the structure served as the royal residence and administrative
+                centre of the rulers. Architecturally, Rajwada is noted for its unique blend of Maratha, Mughal, and
+                French styles. A distinct feature of its design is the use of stone for the lower three floors and wood
+                for the upper levels. Though the palace has been partially destroyed and restored multiple times due to
+                several devastating fires—most notably in 1801, 1837, and 1984—it remains a major cultural attraction
+                today. Visitors can explore the palace's museum, which displays artifacts from the Holkar era, and enjoy
+                the surrounding garden that features a prominent statue of Queen Ahilya Bai Holkar.</p>
+
+        </div>
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "rajwada" %}
+    {% show_reviews "rajwada" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1840.144144628057!2d75.85336953867032!3d22.717523668972365!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fd0a3c2422a1%3A0xb8cf3a1b62708158!2sRajwada%20Palace!5e0!3m2!1sen!2sin!4v1765309293510!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html

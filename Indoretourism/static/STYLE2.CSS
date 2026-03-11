@@ -1,0 +1,265 @@
+/* --- Global Styles & Colors --- */
+:root {
+    --color-red: #CC0000;
+    /* Primary Red */
+    --color-light-red: #FF4136;
+    /* Secondary Red */
+    --color-grey-bg: #F4F4F4;
+    /* Lightest Grey Background */
+    --color-grey-dark: #666;
+    /* Dark Grey Text */
+    --color-black: #333;
+    /* Blackish Text */
+    --color-white: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--color-white);
+    color: var(--color-black);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-black);
+}
+
+/* --- 1. Top Header --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: var(--color-grey-bg);
+    /* Light Grey Header */
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-red {
+    color: var(--color-red);
+}
+
+.logo-grey {
+    color: var(--color-grey-dark);
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-menu li a {
+    margin: 0 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: var(--color-grey-dark);
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+}
+
+.actions .fas.fa-search {
+    margin-right: 20px;
+    color: var(--color-grey-dark);
+}
+
+.action-link {
+    margin-left: 20px;
+    font-size: 14px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #ddd;
+    color: var(--color-grey-dark);
+}
+
+.book-btn {
+    border: 1px solid var(--color-red);
+    color: var(--color-red) !important;
+    padding: 5px 10px;
+    border-radius: 3px;
+    margin-left: 25px;
+}
+
+/* --- 2. Hero Section --- */
+.hero-section {
+    position: relative;
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: #E0E0E0;
+    /* Background for the whole strip */
+}
+
+.hero-image-area {
+    flex: 1;
+    /* Takes 50% of the width */
+    max-height: 400px;
+    /* Limit the image height */
+    overflow: hidden;
+}
+
+.hero-image-area img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-text-overlay {
+    flex: 1;
+    /* Takes the other 50% */
+    background-color: var(--color-red);
+    /* Red Background for Text Box */
+    padding: 20px 40px;
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay-content {
+    max-width: 90%;
+}
+
+.hero-text-overlay h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+    line-height: 1.1;
+}
+
+.hero-text-overlay p:first-of-type {
+    /* 'OF THE WEEK' text */
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 0;
+}
+
+.separator {
+    height: 3px;
+    width: 50px;
+    background-color: var(--color-white);
+    margin: 10px 0 20px 0;
+}
+
+.hero-text-overlay ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.hero-text-overlay ul li {
+    margin-bottom: 10px;
+    line-height: 1.4;
+    position: relative;
+    padding-left: 15px;
+}
+
+.hero-text-overlay ul li::before {
+    content: "•";
+    color: var(--color-grey-dark);
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* --- 3. Main Content Section --- */
+.main-content-area {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.left-text-column {
+    flex: 2;
+    /* Takes a larger portion, e.g., 60% */
+    padding-right: 40px;
+}
+
+.left-text-column p {
+    line-height: 1.7;
+    color: var(--color-grey-dark);
+}
+
+.red-text {
+    color: var(#ddd);
+}
+
+.red-button {
+    background-color: var(--color-red);
+    color: var(--color-white);
+    border: none;
+    padding: 10px 25px;
+    margin-top: 20px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.right-stories-column {
+    flex: 1;
+    /* Takes the smaller portion, e.g., 40% */
+    background-color: var(--color-grey-bg);
+    /* Grey Background */
+    padding: 20px;
+}
+
+.column-header {
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.column-header a {
+    display: inline-block;
+    padding: 5px 10px;
+    margin-right: 15px;
+    font-weight: bold;
+    color: var(--color-grey-dark);
+}
+
+.column-header .active-tab {
+    color: var(--color-red);
+    /* Active tab is Red */
+    border-bottom: 3px solid var(--color-red);
+}
+
+.story-item {
+    border-bottom: 1px dashed #ccc;
+    padding: 10px 0;
+    display: flex;
+}
+
+.story-item:last-child {
+    border-bottom: none;
+}
+
+.story-text h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    color: var(--color-black);
+}
+
+.story-meta {
+    font-size: 10px;
+    color: var(--color-red);
+    margin: 0 0 5px 0;
+
+}
+
+.story-text p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--color-grey-dark);
+    font-style: oblique;
+}

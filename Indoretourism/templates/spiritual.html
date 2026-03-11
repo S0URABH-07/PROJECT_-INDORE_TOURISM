@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spiritual Places - Indore Tourism</title>
+    <style>
+        /* Global Styles (Same as previous page) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: white;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #ff5722;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .search-box input {
+            padding: 8px;
+            border: none;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        /* Header Section */
+        .page-header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .page-header h1 {
+            color: #ff5722;
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .page-header p {
+            color: #cccccc;
+            font-size: 1.2rem;
+        }
+
+        /* Grid Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        /* Card Styling */
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+            color: #333;
+        }
+
+        .card-title {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .card-desc {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .btn-view {
+            display: inline-block;
+            padding: 8px 16px;
+            border: 2px solid #ff5722;
+            color: #ff5722;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .btn-view:hover {
+            background-color: #ff5722;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid #ff5722;
+            padding: 20px;
+            text-align: center;
+            color: #aaa;
+            background-color: #000;
+            margin-top: auto;
+        }
+        
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Indore Tourism</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <!-- <a href="#">Contact</a> -->
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <h1>Spiritual Places</h1>
+        <p>Experience peace and divinity in the holy temples of Indore.</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="../static/img/Annapurna4.jpeg" alt="Annapurna Mata Mandir">
+            <div class="card-content">
+                <div class="card-title">Annapurna Mata Mandir</div>
+                <p class="card-desc">Famous for its resemblance to the Madurai Meenakshi Temple, dedicated to the Goddess of Food.</p>
+                <a href="annpurna.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/Badaganpati1.jpeg" alt="Bada Ganpati">
+            <div class="card-content">
+                <div class="card-title">Bada Ganpati</div>
+                <p class="card-desc">Known for housing one of the largest idols of Lord Ganesha in the world, measuring 25 feet.</p>
+                <a href="badaganpati.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/khajrana1.jpeg" alt="Khajrana Ganesh">
+            <div class="card-content">
+                <div class="card-title">Khajrana Ganesh Mandir</div>
+                <p class="card-desc">One of the most visited temples in Indore, built by Rani Ahilyabai Holkar.</p>
+                <a href="khajrana.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/hanumanji.jpg" alt="Pitreshwar Hanuman Ji">
+            <div class="card-content">
+                <div class="card-title">Pitreshwar Hanuman Ji</div>
+                <p class="card-desc">Home to the tallest statue of Lord Hanuman in Indore, located on Pitreshwar Parvat.</p>
+                <a href="pitreshwar.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/ranjit3.jpg" alt="Ranjeet Hanuman Ji">
+            <div class="card-content">
+                <div class="card-title">Ranjeet Hanuman Ji</div>
+                <p class="card-desc">A very powerful and ancient Hanuman temple, believed to grant victory (Ranjeet) to devotees.</p>
+                <a href="ranjit.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/kankeshwari1.jpg" alt="Kankeshwari Mata Mandir">
+            <div class="card-content">
+                <div class="card-title">Kankeshwari Mata Mandir</div>
+                <p class="card-desc">A beautiful temple with intricate architecture dedicated to Goddess Kankeshwari.</p>
+                <a href="kankeshwari.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/kanchmandir2.jpg" alt="Kanch Mandir">
+            <div class="card-content">
+                <div class="card-title">Kanch Mandir</div>
+                <p class="card-desc">A Jain temple made entirely of glass and mirrors, showcasing exquisite craftsmanship.</p>
+                <a href="kanchmandir.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/iskonnipania2.webp" alt="ISKCON Temple">
+            <div class="card-content">
+                <div class="card-title">ISKCON Temple</div>
+                <p class="card-desc">A magnificent temple dedicated to Lord Krishna and Radha, known for its spiritual vibrations.</p>
+                <a href="iskcon.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/gomatgiri2.jpg" alt="Gomatgiri">
+            <div class="card-content">
+                <div class="card-title">Gomatgiri</div>
+                <p class="card-desc">A Jain pilgrimage center on a hillock with a 21-foot statue of Lord Gomteshwar.</p>
+                <a href="gomatgiri.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/bijasanmata2.jpeg" alt="Bijasan Mata Mandir">
+            <div class="card-content">
+                <div class="card-title">Bijasan Mata Mandir</div>
+                <p class="card-desc">Located atop a hill near the airport, offering a panoramic view of the city.</p>
+                <a href="bijasan.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/24 Avtar tample depalpur2.jpg" alt="24 Avtar Mandir">
+            <div class="card-content">
+                <div class="card-title">24 Avtar Mandir</div>
+                <p class="card-desc">A unique temple dedicated to the 24 incarnations (Avatars) of Lord Vishnu.</p>
+                <a href="24avtar.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="../static/img/vaishnodevi.jpg" alt="24 Avtar Mandir">
+            <div class="card-content">
+                <div class="card-title">VAISHNAV MANDIR</div>
+                <p class="card-desc">A unique temple dedicated to the 24 incarnations (Avatars) of Lord Vishnu.</p>
+                <a href="vaishnav.html" class="btn-view">View Details</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 indoretourism. All rights reserved.</p>
+        <p>Facebook | Instagram | Twitter</p>
+    </footer>
+
+</body>
+</html>

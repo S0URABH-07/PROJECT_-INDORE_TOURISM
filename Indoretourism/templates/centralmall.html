@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central Mall </title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li> -->
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/centralmall.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1>Central Mall</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p>Central Mall in Indore offers popular fashion, footwear, and lifestyle brands with food options and
+                    clean interiors. Its central location and easy access make it ideal for quick shopping and family
+                    visits.</p>
+                <ul>
+                    <li>Located in a central, easily accessible area of the city</li>
+                    <li>Offers popular fashion, footwear, and lifestyle brands Includes accessories, cosmetics, and
+                        daily-need stores</li>
+                    <li>Food outlets available for quick bites Family-friendly and suitable for quick visits</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">Central Mall
+
+                <p>Central Mall in Indore is a well-known shopping destination offering a wide range of fashion,
+                    footwear, lifestyle brands, and accessories under one roof. The mall features food outlets, clean
+                    interiors, and a comfortable layout for easy shopping. Its central location ensures smooth
+                    accessibility, while the organized floors and family-friendly environment make it ideal for quick
+                    shopping, casual outings, and weekend visits.</p>
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "centralmall" %}
+    {% show_reviews "centralmall" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3681.026571838868!2d75.83511212533469!3d22.69005472865517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fc4ee72138bf%3A0xcaf79d9d7143c590!2sAnnapurna%20Mandir%2C%20Indore%2C%20Madhya%20Pradesh%20452009!5e0!3m2!1sen!2sin!4v1765288805473!5m2!1sen!2sin"
+                        width="600" height="450" style="border:10;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

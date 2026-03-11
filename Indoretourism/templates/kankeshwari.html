@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KANKESHWARI MANDIR</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li>
+                 -->
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/kankeshwari1.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1> KANKESHWARI MANDIR</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p>The temple stands out with its pristine white marble structure, offering a visually stunning and
+                    calming experience.</p>
+                <ul>
+                    <li>Situated on a hilltop, the temple offers panoramic views of the surrounding area.</li>
+                    <li>The temple features traditional Indian architectural styles.
+                        Intricate carvings and sculptures adorn the temple, reflecting the artistry of the region.</li>
+                    <li>The temple plays a vital role in the local community, fostering cultural and spiritual
+                        activities.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">KANKESHWARI MANDIR</h1>
+            <P>The Kankeshwari Mata Temple in Indore, also known as the "Safed Mandir" (White Temple), is a beautiful,
+                serene Hindu shrine known for its striking white architecture, peaceful ambiance, and modern-traditional
+                blend, featuring intricate carvings, lush gardens, and facilities like wheelchair access, making it a
+                popular spiritual spot for devotees seeking blessings and quiet reflection, especially during festivals
+                like Navratri.
+            </P>
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "kankeshwari" %}
+    {% show_reviews "kankeshwari" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.462227575374!2d75.8664127753361!3d22.74822132651072!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39630331ab95a999%3A0xbac6f47bc36b81b0!2sKankeshwari%20Mata%20Temple!5e0!3m2!1sen!2sin!4v1765308809885!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

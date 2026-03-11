@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li> -->
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/bijasanmata2.jpeg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1>BIJASAN MATA MANDIR</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p>Bijasan Mata (a form of Shakti/Durga), considered a goddess of fortune and fertility.</p>
+                <ul>
+                    <li>Located on a hill near Indore Airport, offering beautiful views of the city </li>
+                    <li> Believed to grant wishes, protection, and prosperity; unique for housing all nine forms of
+                        Durga.</li>
+                    <li>Linked to Maharaja Shivajirao Holkar, with renovations in 1920, and features a former Holkar
+                        guesthouse turned BSF museum nearby</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">BIJASAN MATA MANDIR</h1>
+            <p>Bijasan Mata Mandir in Indore, perched atop Bijasan Hill, is a revered Hindu temple dedicated to Goddess
+                Durga (Bijasan Mata), known for fulfilling desires, especially for prosperity and fertility, attracting
+                huge crowds during the Navratri festival where grand fairs and rituals occur. The temple offers
+                panoramic city views, houses idols of the nine Durga forms, and is a spiritual hub known for its
+                peaceful atmosphere, traditional architecture, and significant cultural events, making it a popular
+                destination for devotees and tourists seeking blessings and serenity. </p>
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "bijasan" %}
+    {% show_reviews "bijasan" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d84038.77602086795!2d75.69700550002842!3d22.721752206644535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fe059d6b45cf%3A0x288963c6f79de2cb!2sShree%20Bijasan%20Mata%20Mandir%20Indore!5e0!3m2!1sen!2sin!4v1765309070016!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

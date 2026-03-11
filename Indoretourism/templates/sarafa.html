@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li>
+                 -->
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/sarafa foodie.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1>SARAFA BAZAR</h1>
+                <p>POINTS</p>
+                <div class="separator"></div>
+                <p>Jewellery during the day, food at night.</p>
+                <ul>
+                    <li>Heart of Indore, near Rajwada Palace </li>
+                    <li>Must-Try Foods: Bhutte ka Kees, Dahi Vada, Jalebi, Malpua, Pani Puri, Gararu (seasonal),
+                        Shikanji, Coconut Crush, Falooda.</li>
+                    <li>Tips: Go after 9 PM for food, avoid peak crowds if possible (try 4-5 PM to see transformation),
+                        eat less at each stall to try more, walk or take auto (narrow streets)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">SARAFA BAZAR </h1>
+            <p> is a unique market that transforms from a daytime jewelry hub into Indore's most vibrant night food
+                street, famous for its dazzling array of local delicacies like Dahi Vada, Garadu, Jalebi, and Bhutta
+                Kees, attracting crowds with its lively atmosphere, dazzling lights, and delicious, hygienic street food
+                that offers a sensory feast until the early hours.
+                A Tale of Two Markets
+                By day, Sarafa Bazaar buzzes with gold and silver merchants, a traditional jewelry market. But as night
+                falls, typically after 8-9 PM, it undergoes a magical metamorphosis, becoming a sprawling, energetic
+                food market. Lanes once filled with precious metals now overflow with food stalls, creating a feast for
+                the senses with sizzling snacks, sweet treats, and aromatic spices. </p>
+
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "sarafa" %}
+    {% show_reviews "sarafa" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3681.026571838868!2d75.83511212533469!3d22.69005472865517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fc4ee72138bf%3A0xcaf79d9d7143c590!2sAnnapurna%20Mandir%2C%20Indore%2C%20Madhya%20Pradesh%20452009!5e0!3m2!1sen!2sin!4v1765288805473!5m2!1sen!2sin"
+                        width="600" height="450" style="border:10;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html

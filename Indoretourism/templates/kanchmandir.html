@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li> -->
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/kanchmandir2.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1> KANCH MANDIR</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p>The entire structure uses glass and mirrors extensively, giving it a fairytale, "sheesh mahal" (glass
+                    palace) feel.</p>
+                <ul>
+                    <li>Near Marothia Bazaar, easily accessible from Indore Junction. </li>
+                    <li> A central place for Jain festivals, with special events like the annual Ratha Yatra. </li>
+                    <li>A functioning Jain temple housing idols of Tirthankaras, particularly Lord Mahavira, whose image
+                        is multiplied infinitely by surrounding mirrors.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">KANCH MANDIR</h1>
+            <p> Kanch Mandir, Indore's stunning "Glass Temple," is a unique Jain shrine famed for its breathtaking
+                interior, completely adorned with intricate glass mosaics, mirrors, and colorful tiles on walls,
+                ceilings, and floors, creating a mesmerizing palace of light and reflection. Built in the early 20th
+                century by Jain industrialist Sir Seth Hukumchand, it features beautiful glass murals depicting Jain
+                stories, Chinese glass lamps, and an idol of Lord Mahavira made of black onyx. This architectural marvel
+                offers a serene yet crowded spiritual experience, showcasing incredible artistry and cultural
+                significance for the Jain community </p>
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "kanchmandir" %}
+    {% show_reviews "kanchmandir" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.3170565187897!2d75.84641837533536!3d22.716453927682526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fda6b608a7f3%3A0xa031bf990e77bcb6!2sKanch%20Mandir!5e0!3m2!1sen!2sin!4v1765308865881!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

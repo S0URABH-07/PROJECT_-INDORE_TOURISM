@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li> -->
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/Lalbagh_Palace,_Indore.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1> LALBAGH PALACE </h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p> Lal Bagh Palace in Indore is a grand Holkar dynasty residence showcasing European architecture
+                    (Italian Renaissance, Neo-classical) with French gardens, featuring lavish interiors, Italian
+                    marble, Belgian stained glass, Persian carpets, and Greek myth frescoes</p>
+                <ul>
+                    <li> French and British style layout with geometric lawns, fountains, and flowerbeds.
+                        Includes a waterfall, statue of Queen Ahilya Bai, and rose garden. </li>
+                    <li> Constructed by the Holkar rulers (late 19th-early 20th century).</li>
+                    <li>Displays Holkar dynasty history, including weapons, rare coins (Mughal period), textiles, and
+                        paintings.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">LALBAGH PALACE</h1>
+            <p> Lal Bagh Palace in Indore is a grand Holkar dynasty residence showcasing European architecture (Italian
+                Renaissance, Neo-classical) with French gardens, featuring lavish interiors, Italian marble, Belgian
+                stained glass, Persian carpets, and Greek myth frescoes, now a museum with Holkar artifacts, weapons,
+                coins, and stuffed tigers, notable for its Buckingham Palace-inspired gates and grand ballroom,
+                reflecting royal life until 1978. </p>
+        </div>
+
+
+
+
+        </div>
+    </section>
+    {% load review_tags %}
+    {% show_photos "laalbagh" %}
+    {% show_reviews "laalbagh" %}
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3680.757773523596!2d75.84451927533492!3d22.700059428286643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fdaca5739ae1%3A0x4d96f8bd2eb77a91!2sLal%20Bagh%20Palace!5e0!3m2!1sen!2sin!4v1765309393102!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+</body>
+
+</html>

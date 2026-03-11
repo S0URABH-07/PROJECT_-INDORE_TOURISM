@@ -1,0 +1,44 @@
+<div class="reviews-section" style="padding: 20px; background: #fff; margin-top: 20px;">
+    <h3>Reviews & Ratings for {{ place.name }}</h3>
+
+    <!-- Display Reviews -->
+    <div class="reviews-list">
+        {% for review in reviews %}
+        <div class="review-item" style="border-bottom: 1px solid #eee; padding: 10px 0;">
+            <div class="rating">
+                {% for i in "12345" %}
+                {% if forloop.counter <= review.rating %} <span style="color: gold;">★</span>
+                    {% else %}
+                    <span style="color: #ccc;">★</span>
+                    {% endif %}
+                    {% endfor %}
+            </div>
+            <p>{{ review.comment }}</p>
+            <small style="color: #777;">Posted on {{ review.created_at|date:"M d, Y" }}</small>
+        </div>
+        {% empty %}
+        <p>No reviews yet. Be the first to review!</p>
+        {% endfor %}
+    </div>
+
+    <hr>
+
+    <!-- Add Review Form -->
+    <div class="add-review-form" style="margin-top: 20px;">
+        <h4>Write a Review</h4>
+        <form action="{% url 'add_review' place.slug %}" method="post">
+            {% csrf_token %}
+            <div class="form-group">
+                <label>Rating:</label>
+                {{ form.rating }}
+            </div>
+            <div class="form-group">
+                <label>Comment:</label>
+                {{ form.comment }}
+            </div>
+            <button type="submit"
+                style="background-color: #dc3545; color: white; border: none; padding: 10px 20px; cursor: pointer; margin-top: 10px;">Submit
+                Review</button>
+        </form>
+    </div>
+</div>

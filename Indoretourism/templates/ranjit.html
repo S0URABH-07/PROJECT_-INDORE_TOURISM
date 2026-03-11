@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li>
+                 -->
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/ranjit3.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1> RANJIT HANUMAN TEMPLE</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p>Ranjeet Hanuman Temple in Indore is unique for its deity depiction holding a sword and shield,
+                    symbolizing victory over obstacles, making it a powerful spot for devotees seeking success,
+                    strength, and wish fulfillment</p>
+                <ul>
+                    <li>Situated on Futi Kothi Road, Indore, it's a major pilgrimage site.</li>
+                    <li> Celebrates events like Ranjeet Ashtami (Poush Krishna Ashtami) with grand processions (Prabhat
+                        Pheri) and special decorations</li>
+                    <li>A revered pilgrimage site and popular tourist spot symbolizing abundance and cultural heritage
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">RANJIT HANUMAN TEMPLE</h1>
+            <p> Ranjeet Hanuman Temple in Indore is famous for its unique idol of Lord Hanuman holding a sword and
+                shield, symbolizing victory (Ranjeet), a depiction found nowhere else globally, with the demon Ahiravan
+                at his feet, representing triumph over negativity. Established by wrestler Alhadsingh Bharadwaj over a
+                century ago, this temple attracts devotees seeking strength, success, and protection, with legends
+                linking its blessings to kings winning battles, making Tuesdays and Saturdays special days for worship
+                with grand celebrations like Hanuman Jayanti. </p>
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "ranjit" %}
+    {% show_reviews "ranjit" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1840.3735586315265!2d75.83424983867022!3d22.700455969283905!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fdb35fc4cded%3A0xce5f5756985e0a0d!2sMaruti%20App.Opp.Ranjeet%20Hanuman%20Mandir%2C%20Usha%20Nagar%2C%20Sudama%20Nagar%2C%20Indore%2C%20Madhya%20Pradesh%20452009!5e0!3m2!1sen!2sin!4v1765308772160!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

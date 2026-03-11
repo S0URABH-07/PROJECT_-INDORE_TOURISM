@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li>
+                 -->
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/vaishnodevi.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1>VAISHNAV MANDIR</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p>Features a realistic cave system with tunnels and waterfalls, mirroring the original Vaishno Devi
+                    shrine.</p>
+                <ul>
+                    <li>Situated in Guru Nanak Colony, near Lal Bagh Palace, making it easily accessible </li>
+                    <li> Houses the Pindis (idols) of Mahakali, Mahalakshmi, and Saraswati, along with other deities
+                        like Ganesh and Shiva </li>
+                    <li>A popular pilgrimage spot for locals, especially during festivals like Navratri, fulfilling
+                        wishes for many devotees. </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">VAISHNAV MANDIR</h1>
+            <p> Indore's Vaishno Dham is a significant temple complex, built as a spiritual replica of the famous
+                Vaishno Devi shrine in Katra, offering devotees a similar serene cave experience with artificial tunnels
+                and waterfalls leading to idols of Goddesses Mahakali, Mahalakshmi, and Saraswati, providing a peaceful
+                spiritual retreat for many seeking blessings in a tranquil, replica environment close to Lal Bagh
+                Palace. </p>
+        </div>
+        </div>
+    </section>
+
+
+
+    {% load review_tags %}
+    {% show_photos "vaishnav" %}
+    {% show_reviews "vaishnav" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117744.18779926817!2d75.78236591766232!3d22.74660053916941!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fdc2f7bda003%3A0xcbb543407c43a391!2sVaishno%20Devi%20Temple%20Indore!5e0!3m2!1sen!2sin!4v1765309167240!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

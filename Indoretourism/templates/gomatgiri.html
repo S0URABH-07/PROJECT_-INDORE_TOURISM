@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li> -->
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/gomatgiri2.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1>GOMMATGIRI DIGAMBAR JAIN TEMPLE </h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p>A large 21-foot marble statue of Lord Bahubali (Gomateshwara) and 24 smaller marble temples dedicated
+                    to the 24 Tirthankaras.</p>
+                <ul>
+                    <li>On a small hill (hillock) near Indore Airport, offering great views of the city and airport
+                        activity.</li>
+                    <li>Facilities: Includes a dharamshala (guest house), bhojanalaya (restaurant serving Jain food,
+                        often Daal-Baati on Sundays), and clean restrooms</li>
+                    <li>A popular Atishay Kshetra (miraculous place) for Digambar Jains, established around 1986.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">GOMMATGIRI DIGAMBAR JAIN TEMPLE</h1>
+            <p>Gomatgiri, a serene Digambar Jain pilgrimage site near Indore, features a prominent 21-foot statue of
+                Lord Bahubali and 24 marble shrines dedicated to the Tirthankaras, all set atop a hill offering
+                panoramic city and airport views, making it a peaceful escape for spiritual solace and picnics with
+                facilities like a dharamshala and bhojanalaya serving Jain food. </p>
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "gomatgiri" %}
+    {% show_reviews "gomatgiri" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.5291883771215!2d75.77069217533608!3d22.7457344266024!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396301da2235d039%3A0x9affbe58a9724b9f!2sGommatgiri%20Digambar%20Jain%20Mandir!5e0!3m2!1sen!2sin!4v1765308995948!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

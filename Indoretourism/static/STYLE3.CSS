@@ -1,0 +1,229 @@
+/* --- Global Styles & Colors --- */
+:root {
+    --color-red: #CC0000;
+    /* Primary Red */
+    --color-light-red: #FF4136;
+    /* Secondary Red */
+    --color-grey-bg: #F4F4F4;
+    /* Lightest Grey Background */
+    --color-grey-dark: #666;
+    /* Dark Grey Text */
+    --color-black: #333;
+    /* Blackish Text */
+    --color-white: #FFFFFF;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--color-white);
+    color: var(--color-black);
+}
+
+a {
+    text-decoration: none;
+    color: var(--color-black);
+}
+
+/* --- 1. Top Header --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: var(--color-grey-bg);
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-red {
+    color: var(--color-red);
+}
+
+.logo-grey {
+    color: var(--color-grey-dark);
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-menu li a {
+    margin: 0 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: var(--color-grey-dark);
+}
+
+/* --- 2. Hero Section --- */
+.hero-section {
+    position: relative;
+    display: flex;
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: #E0E0E0;
+}
+
+.hero-image-area {
+    flex: 1;
+    max-height: 400px;
+    overflow: hidden;
+}
+
+.hero-image-area img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-text-overlay {
+    flex: 1;
+    background-color: var(--color-red);
+    padding: 20px 40px;
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay-content {
+    max-width: 90%;
+}
+
+.hero-text-overlay h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+    line-height: 1.1;
+}
+
+.hero-text-overlay p:first-of-type {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 0;
+}
+
+.separator {
+    height: 3px;
+    width: 50px;
+    background-color: var(--color-white);
+    margin: 10px 0 20px 0;
+}
+
+.hero-text-overlay ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.hero-text-overlay ul li {
+    margin-bottom: 10px;
+    line-height: 1.4;
+    position: relative;
+    padding-left: 15px;
+}
+
+.hero-text-overlay ul li::before {
+    content: "•";
+    color: var(--color-grey-dark);
+    /* Consider changing to white for better visibility on red bg */
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* --- 3. Main Content Section --- */
+.main-content-area {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.left-text-column {
+    flex: 1;
+    /* Changed to take full width if no right column exists */
+    padding-right: 0;
+}
+
+.left-text-column p {
+    line-height: 1.7;
+    color: var(--color-grey-dark);
+    font-size: 1.1rem;
+    text-align: justify;
+}
+
+/* Text Colors */
+.red-text {
+    /* Fixed: Pehle yaha galat variable tha */
+    color: var(--color-red);
+}
+
+/* --- 4. Location / Map Section (New) --- */
+
+/* Ye section container map ko center karega */
+.location-section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto 60px auto;
+    padding: 0;
+}
+
+.location-section h2 {
+    color: var(--color-black);
+    font-size: 28px;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--color-red);
+    padding-left: 15px;
+}
+
+/* Map ke bahar ka wrapper */
+.mapouter {
+    position: relative;
+    text-align: right;
+    width: 100%;
+    height: 450px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    /* Map ke niche shadow */
+}
+
+.gmap-canvas {
+    overflow: hidden;
+    background: none !important;
+    width: 100%;
+    height: 100%;
+}
+
+.gmap-canvas iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* --- Mobile Responsive Fixes --- */
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+    }
+
+    .hero-image-area,
+    .hero-text-overlay {
+        flex: auto;
+        width: 100%;
+    }
+
+    .main-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

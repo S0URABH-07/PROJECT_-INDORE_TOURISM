@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li> -->
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/Ralamandal2.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1> RALAMANDAL WILDLIFE SANCTUARY</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p> is a significant protected area known for its hilly terrain, diverse flora.</p>
+                <ul>
+                    <li>Near Indore, originally a hunting ground for Holkar royalty, with a historic hunting lodge
+                        (Shikargah) on a hill.</li>
+                    <li> Flora: Teak, Bamboo, Saja, Babul, Palash, and Eucalyptus are common..</li>
+                    <li>Fauna: Black Buck, Chital, Sambar, Blue Bull (Nilgai), Barking Deer, Jackals, Hyenas,
+                        Porcupines, Leopards, and rich birdlife (Peafowl, Kingfishers, Parakeets).</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">RALAMANDAL WILDLIFE SANCTUARY</h1>
+            <p> Ralamandal Wildlife Sanctuary, located near Indore, is a significant protected area known for its hilly
+                terrain, diverse flora like teak and bamboo, and rich birdlife, offering visitors trekking opportunities
+                and glimpses of animals such as deer, blackbuck, and nilgai, though some find wildlife sightings
+                inconsistent with expectations, highlighting its value more for nature walks, fresh air, and panoramic
+                city views from the Ralamandal Hill. </p>
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "ralamandal" %}
+    {% show_reviews "ralamandal" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3682.177715969363!2d75.89847847533359!3d22.64716168023337!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962e4ac96cf44b7%3A0x728b3c6b4c45d807!2sRalamandal%2C%20Indore%2C%20Madhya%20Pradesh%20452020!5e0!3m2!1sen!2sin!4v1765309507423!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

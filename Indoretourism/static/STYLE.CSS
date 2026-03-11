@@ -1,0 +1,257 @@
+/* Color Variables for easy adjustment */
+:root {
+    --primary-red: #D93636;
+    /* Vibrant Red for accents */
+    --dark-grey: #333333;
+    /* Dark Grey for text and main background */
+    --light-grey: #f4f4f4;
+    /* Light Grey for section backgrounds */
+    --white: #ffffff;
+}
+
+/* Base Styles & Typography */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: var(--dark-grey);
+    /* Main background color */
+    color: var(--white);
+    /* Default text color */
+}
+
+h1,
+h2,
+h3 {
+    margin-top: 0;
+    color: var(--primary-red);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-red);
+}
+
+/* --- Header and Navigation --- */
+.main-header {
+    background-color: var(--primary-red);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--primary-red);
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--white);
+}
+
+.main-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 25px;
+}
+
+.main-nav a {
+    color: var(--white);
+    font-weight: bold;
+    padding-bottom: 5px;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover {
+    color: var(--dark-grey);
+    border-bottom: 2px solid var(--primary-red);
+}
+
+.search-container {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+    /* Ensures icon stays within border-radius */
+}
+
+.search-input {
+    flex-grow: 1;
+    /* Allows input to take available space */
+    border: none;
+    padding: 8px 12px;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-button i {
+    font-size: 18px;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background: url("../static/img/background1.jpg.png") no-repeat center center/cover;
+    /* Replace with your image */
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    /* Optional: Add a dark overlay for better text readability */
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.4);
+    /* Dark overlay */
+}
+
+.hero-content {
+    position: relative;
+    /* Bring content above the overlay */
+    z-index: 2;
+    color: var(--white);
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    color: var(--white);
+    /* White for contrast on the hero image */
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+
+
+/* --- Main Content Area --- */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.container h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: var(--primary-red);
+}
+
+/* Destination Grid */
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+.destination-card {
+    background-color: var(--light-grey);
+    /* Light grey card background */
+    color: var(--dark-grey);
+    /* Dark grey text inside the card */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    text-align: left;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.destination-card h3 {
+    color: var(--dark-grey);
+}
+
+.destination-card p {
+    margin-bottom: 15px;
+}
+
+.destination-card a {
+    display: inline-block;
+    color: var(--primary-red);
+    font-weight: bold;
+    border: 1px solid var(--primary-red);
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.destination-card a:hover {
+    background-color: var(--primary-red);
+    color: var(--white);
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: var(--dark-grey);
+    color: var(--white);
+    text-align: center;
+    padding: 20px 0;
+    border-top: 2px solid var(--primary-red);
+}
+
+.main-footer a {
+    color: var(--white);
+    transition: color 0.3s;
+}
+
+.main-footer a:hover {
+    color: var(--primary-red);
+}
+
+/* Optional: Simple Media Query for Responsiveness */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+    }
+
+    .main-nav ul {
+        margin-top: 10px;
+    }
+
+    .main-nav li {
+        margin: 0 10px;
+    }
+
+    .hero-content h1 {
+        font-size: 2em;
+    }
+}

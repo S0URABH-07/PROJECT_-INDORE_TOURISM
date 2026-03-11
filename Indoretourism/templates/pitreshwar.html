@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li>
+                 -->
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/hanumanji.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1>PITRA PARVAT HANUMAN MANDIR</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p>Pitra Parvat in Indore is a significant hilltop shrine famous for its massive 72-ft tall, meditative
+                    Pitreshwar Hanuman statue</p>
+                <ul>
+                    <li>Located on A hillock on Bijasan Road, Indore, offering panoramic city views and a serene
+                        environment.</li>
+                    <li>A place for Pitra Dosha rituals (ancestral rites) and spiritual rejuvenation, honoring ancestors
+                        and seeking blessings. </li>
+                    <li> Features a temple complex, prayer areas, walking paths, and an impressive laser light show in
+                        the evenings.</li>
+
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">PITRA PARVAT HANUMAN MANDIR</h1>
+            <p> Pitra Parvat in Indore is a significant spiritual and tourist spot, famous for the majestic 72-foot-tall
+                Ashtadhatu statue of Lord Hanuman in a meditative posture at the Pitreshwar Hanuman Temple. This hill,
+                once Dev Dham Tekri, transformed with eco-initiatives like tree planting in memory of ancestors (Pitra),
+                blending devotion, nature, and cultural heritage. Visitors flock for blessings, panoramic city views,
+                and to see the unique seated Hanuman idol, making it a serene escape with light shows and spiritual
+                ambiance</p>
+        </div>
+
+
+
+
+        </div>
+    </section>
+
+    {% load review_tags %}
+    {% show_photos "pitreshwar" %}
+    {% show_reviews "pitreshwar" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3679.2129019706804!2d75.76999067533632!3d22.757478926168908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396301c61b0179b7%3A0x3414df2ba88c47cd!2sPitra%20Parvat!5e0!3m2!1sen!2sin!4v1765308720294!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

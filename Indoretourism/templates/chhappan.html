@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li>
+                 -->
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/chappan-dukaan-1.jpg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1> CHHAPPAN DUKAN </h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p> Named for the 56 shops that historically lined the street, all specializing in different foods.</p>
+                <ul>
+                    <li> 56 Dukan Street, New Palasia, Indore (Pincode 452001).</li>
+                    <li> Active from early morning (6 AM) to night (10 PM), busy during breakfast & evenings. </li>
+                    <li>n essence, it's Indore's iconic, hygienic, and diverse food destination, perfect for
+                        experiencing local flavors. </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">CHHAPPAN DUKAN </h1>
+            <p> Chappan Dukan, meaning "56 Shops," is Indore's famous, hygienically developed food street in New
+                Palasia, celebrated for its vibrant atmosphere and diverse, affordable street food from traditional poha
+                and chaat to unique hot dogs and momos. Redeveloped as a "Clean Street Food Hub," this spot buzzes with
+                activity from morning namkeen to late-night snacks, featuring iconic vendors like Young Tarang and big
+                sweet shops, making it a must-visit culinary landmark for locals and tourists seeking authentic Indori
+                flavors in a well-managed, lively setting. </p>
+        </div>
+        </div>
+    </section>
+
+
+
+    {% load review_tags %}
+    {% show_photos "chhappan" %}
+    {% show_reviews "chhappan" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3681.026571838868!2d75.83511212533469!3d22.69005472865517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fc4ee72138bf%3A0xcaf79d9d7143c590!2sAnnapurna%20Mandir%2C%20Indore%2C%20Madhya%20Pradesh%20452009!5e0!3m2!1sen!2sin!4v1765288805473!5m2!1sen!2sin"
+                        width="600" height="450" style="border:10;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+</body>
+
+</html>

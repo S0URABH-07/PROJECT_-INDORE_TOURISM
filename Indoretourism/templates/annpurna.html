@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEMPLATE</title>
+    <link rel="stylesheet" href="../static/STYLE3.CSS">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-red">INDORE </span><span class="logo-grey">TOURISM</span>
+        </div>
+        <nav class="nav-menu">
+            <ul>
+                <!-- <li><a href="#">EXPLORE</a></li>
+                <li><a href="#">EXPERIENCES</a></li>
+                <li><a href="#">PLAN YOUR TRIP</a></li>
+                 -->
+            </ul>
+        </nav>
+
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-image-area">
+            <img src="../static/img/Annapurna4.jpeg" alt="Cave Entrance">
+        </div>
+
+        <div class="hero-text-overlay">
+            <div class="overlay-content">
+                <h1>ANNAPURNA TEMPLE</h1>
+                <p>POINTS:</p>
+                <div class="separator"></div>
+                <p> Temple is Dedicated to Goddess Annapurna, the provider of food, sustenance, and prosperity.</p>
+                <ul>
+                    <li>Situated in Indore, Madhya Pradesh, India</li>
+                    <li> Famous for its four majestic, life-sized elephant statues guarding the main gate.</li>
+                    <li>A revered pilgrimage site and popular tourist spot symbolizing abundance and cultural heritage
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="main-content-area">
+        <div class="left-text-column">
+            <h1 class="red-text">ANNAPURNA TEMPLE</h1>
+            <p> The Annapurna Temple in Indore is a significant Hindu pilgrimage site dedicated to Goddess Annapurna,
+                the provider of food, known for its stunning blend of Indo-Aryan and Dravidian architecture, striking
+                facade with four life-sized elephant statues, intricate carvings, and murals depicting mythological
+                tales, offering spiritual solace and a cultural experience for devotees and tourists alike, with
+                additional shrines for Shiva, Hanuman, and Kalabhairava within its premises </p>
+        </div>
+
+        </div>
+    </section>
+
+
+    {% load review_tags %}
+    {% show_photos "annpurna" %}
+    {% show_reviews "annpurna" %}
+
+    <section>
+        <div class="col-lg-4 col-12">
+            <h2 class="tm-text-primary mb-5">Location</h2>
+            <!-- Map -->
+            <div class="mapouter mb-4">
+                <div class="gmap-canvas">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3681.026571838868!2d75.83511212533469!3d22.69005472865517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3962fc4ee72138bf%3A0xcaf79d9d7143c590!2sAnnapurna%20Mandir%2C%20Indore%2C%20Madhya%20Pradesh%20452009!5e0!3m2!1sen!2sin!4v1765288805473!5m2!1sen!2sin"
+                        width="600" height="450" style="border:10;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
